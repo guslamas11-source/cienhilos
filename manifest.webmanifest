@@ -1,0 +1,1 @@
+{"name": "Cien Hilos", "short_name": "Cien Hilos", "lang": "es", "start_url": "/cienhilos/", "scope": "/cienhilos/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#07382d", "icons": [{"src": "/cienhilos/assets/icono-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/cienhilos/assets/icono-512.png", "sizes": "512x512", "type": "image/png"}]}

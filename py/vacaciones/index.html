@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es-PY" data-pais="py">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de vacaciones en Paraguay: cuántos días te tocan | Cien Hilos Paraguay</title>
+<meta name="description" content="Cuántos días de vacaciones te corresponden en Paraguay según tu antigüedad: 12, 18 o 30 días hábiles corridos (Código del Trabajo, art. 218). Con tu fecha de ingreso.">
+<link rel="canonical" href="https://guslamas11-source.github.io/cienhilos/py/vacaciones/">
+<meta property="og:title" content="Calculadora de vacaciones en Paraguay: cuántos días te tocan">
+<meta property="og:description" content="Cuántos días de vacaciones te corresponden en Paraguay según tu antigüedad: 12, 18 o 30 días hábiles corridos (Código del Trabajo, art. 218). Con tu fecha de ingreso.">
+<meta property="og:url" content="https://guslamas11-source.github.io/cienhilos/py/vacaciones/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PY">
+<meta property="og:image" content="https://guslamas11-source.github.io/cienhilos/py/assets/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/cienhilos/py/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/cienhilos/py/assets/icono-192.png">
+<meta name="theme-color" content="#07382d">
+<link rel="icon" href="/cienhilos/py/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/cienhilos/py/assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/cienhilos/py/assets/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Calculadora de vacaciones en Paraguay: cuántos días te tocan", "description": "Cuántos días de vacaciones te corresponden en Paraguay según tu antigüedad: 12, 18 o 30 días hábiles corridos (Código del Trabajo, art. 218). Con tu fecha de ingreso.", "url": "https://guslamas11-source.github.io/cienhilos/py/vacaciones/", "inLanguage": "es-PY", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "Cien Hilos Paraguay", "url": "https://guslamas11-source.github.io/cienhilos/py/"}}</script>
+
+</head>
+<body>
+<header class="sitio"><div class="envoltura">
+<a class="logo" href="/cienhilos/py/"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32.0,26.0L32.0,14.0M32.0,14.0C30.4,2.0 48.3,6.8 41.0,16.4M35.0,26.8L41.0,16.4M41.0,16.4C45.6,5.3 58.7,18.4 47.6,23.0M37.2,29.0L47.6,23.0M47.6,23.0C57.2,15.7 62.0,33.6 50.0,32.0M38.0,32.0L50.0,32.0M50.0,32.0C62.0,30.4 57.2,48.3 47.6,41.0M37.2,35.0L47.6,41.0M47.6,41.0C58.7,45.6 45.6,58.7 41.0,47.6M35.0,37.2L41.0,47.6M41.0,47.6C48.3,57.2 30.4,62.0 32.0,50.0M32.0,38.0L32.0,50.0M32.0,50.0C33.6,62.0 15.7,57.2 23.0,47.6M29.0,37.2L23.0,47.6M23.0,47.6C18.4,58.7 5.3,45.6 16.4,41.0M26.8,35.0L16.4,41.0M16.4,41.0C6.8,48.3 2.0,30.4 14.0,32.0M26.0,32.0L14.0,32.0M14.0,32.0C2.0,33.6 6.8,15.7 16.4,23.0M26.8,29.0L16.4,23.0M16.4,23.0C5.3,18.4 18.4,5.3 23.0,16.4M29.0,26.8L23.0,16.4M23.0,16.4C15.7,6.8 33.6,2.0 32.0,14.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Cien<span> Hilos</span></a>
+<a class="pais" href="https://guslamas11-source.github.io/cienhilos/" title="Cambiar de país">Paraguay, cambiar</a><nav class="menu" aria-label="Calculadoras"><a href="/cienhilos/py/#trabajo" aria-current="page">Trabajo</a><a href="/cienhilos/py/#impuestos">Impuestos</a><a href="/cienhilos/py/#plata">Plata</a><a href="/cienhilos/py/#documentos">Documentos</a></nav>
+</div></header>
+<main><div class="envoltura">
+<nav class="migas" aria-label="Ubicación"><a href="/cienhilos/py/">Inicio</a> › <a href="/cienhilos/py/#trabajo">Trabajo</a></nav>
+<h1>Calculadora de vacaciones</h1>
+<p class="bajada">Poné tu fecha de ingreso y te decimos cuántos días de vacaciones te corresponden este año y cuándo cambia la cantidad.</p>
+
+<form class="tarjeta calc" id="f" onsubmit="return false">
+  <div class="fila">
+    <div class="campo"><label for="ingreso">Fecha de ingreso al trabajo</label><input id="ingreso" type="date"></div>
+    <div class="campo"><label for="hoy">Fecha a calcular</label><input id="hoy" type="date"><span class="ayuda">Por defecto, hoy.</span></div>
+  </div>
+  <div class="resultado" aria-live="polite">
+    <div class="etiqueta">Días de vacaciones por año trabajado</div>
+    <div class="grande" id="res">–</div>
+    <div class="etiqueta" id="det">Cargá tu fecha de ingreso.</div>
+  </div>
+</form>
+
+<div class="anuncio"></div>
+
+<h2>Cuántos días de vacaciones corresponden en Paraguay</h2>
+<p>El Código del Trabajo, en su artículo 218 (texto de la Ley 496/95), da a todo trabajador un período de vacaciones pagas <b>después de cada año de trabajo continuo</b> con el mismo empleador:</p>
+<ul>
+  <li><b>Hasta 5 años de antigüedad:</b> 12 días hábiles corridos.</li>
+  <li><b>Más de 5 y hasta 10 años:</b> 18 días hábiles corridos.</li>
+  <li><b>Más de 10 años:</b> 30 días hábiles corridos.</li>
+</ul>
+<p>La ley también dice que las vacaciones empiezan un lunes, o el siguiente día hábil si ese lunes es feriado.</p>
+
+<h3>Ejemplos</h3>
+<div class="ejemplo"><b>Entraste en marzo de 2024:</b> en marzo de 2025 cumpliste tu primer año y te corresponden 12 días hábiles corridos por cada año, hasta que cumplas 5 años.</div>
+<div class="ejemplo"><b>Tenés 7 años en la empresa:</b> te corresponden 18 días hábiles corridos.</div>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué significa «días hábiles corridos»?</summary><p>Es lo que dice la ley: se cuentan los días hábiles de corrido, desde el lunes en que empiezan. Los domingos y los feriados no se cuentan como días de vacaciones.</p></details>
+<details><summary>¿Tengo vacaciones antes de cumplir el primer año?</summary><p>El derecho nace al cumplir un año de trabajo continuo. Si la relación termina antes, consultá con el Ministerio de Trabajo cómo se compensa.</p></details>
+<details><summary>¿Cuándo me pagan las vacaciones?</summary><p>Se pagan antes de empezar el descanso, con tu salario normal por esos días.</p></details>
+<details><summary>¿Puedo vender mis vacaciones?</summary><p>El descanso es obligatorio: la idea de la ley es que lo tomes. Ante una situación especial, consultá con el Ministerio de Trabajo, Empleo y Seguridad Social.</p></details>
+
+</div></main>
+<footer class="sitio"><div class="envoltura">
+<p>Cien Hilos: calculadoras gratis. Cifras de Paraguay vigentes desde julio de 2026. Los resultados son orientativos: para tu caso, consultá con un contador o con el Ministerio de Trabajo.</p>
+<p><a href="/cienhilos/py/sobre/">Sobre el sitio</a> · <a href="/cienhilos/py/privacidad/">Privacidad</a> · <a href="/cienhilos/py/contacto/">Contacto</a> · Actualizado: 31/12/2026</p>
+</div></footer>
+<script src="/cienhilos/py/assets/ui.js"></script><script src="/cienhilos/py/assets/calculos.js"></script><script src="/cienhilos/py/assets/docs.js"></script><script src="/cienhilos/py/assets/tejidos.js"></script><script src="/cienhilos/py/assets/portada-pais.js"></script>
+<script src="/cienhilos/py/assets/p-vacaciones.js"></script>
+</body>
+</html>

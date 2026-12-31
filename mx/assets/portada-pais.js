@@ -1,0 +1,1 @@
+window.PORTADA = { tejido: "sarape", descuento: "ISR e IMSS", p: "%", archivo: "Mi sueldo en sarape.png", boton: "Compartir mi sarape", neto: s => { const r = CMX.neto(s); return { desc: r.isr + r.imss, neto: r.neto }; } };

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-PY" data-pais="py">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de ahorro: cuánto juntás ahorrando todos los meses | Cien Hilos Paraguay</title>
+<meta name="description" content="Calculá cuánto vas a tener si ahorrás un monto fijo por mes con interés compuesto, y cuánto necesitás ahorrar para llegar a una meta. En guaraníes o dólares.">
+<link rel="canonical" href="https://guslamas11-source.github.io/cienhilos/py/ahorro/">
+<meta property="og:title" content="Calculadora de ahorro: cuánto juntás ahorrando todos los meses">
+<meta property="og:description" content="Calculá cuánto vas a tener si ahorrás un monto fijo por mes con interés compuesto, y cuánto necesitás ahorrar para llegar a una meta. En guaraníes o dólares.">
+<meta property="og:url" content="https://guslamas11-source.github.io/cienhilos/py/ahorro/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PY">
+<meta property="og:image" content="https://guslamas11-source.github.io/cienhilos/py/assets/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/cienhilos/py/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/cienhilos/py/assets/icono-192.png">
+<meta name="theme-color" content="#07382d">
+<link rel="icon" href="/cienhilos/py/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/cienhilos/py/assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/cienhilos/py/assets/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Calculadora de ahorro: cuánto juntás ahorrando todos los meses", "description": "Calculá cuánto vas a tener si ahorrás un monto fijo por mes con interés compuesto, y cuánto necesitás ahorrar para llegar a una meta. En guaraníes o dólares.", "url": "https://guslamas11-source.github.io/cienhilos/py/ahorro/", "inLanguage": "es-PY", "dateModified": "2026-12-31", "isPartOf": {"@type": "WebSite", "name": "Cien Hilos Paraguay", "url": "https://guslamas11-source.github.io/cienhilos/py/"}}</script>
+
+</head>
+<body>
+<header class="sitio"><div class="envoltura">
+<a class="logo" href="/cienhilos/py/"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32.0,26.0L32.0,14.0M32.0,14.0C30.4,2.0 48.3,6.8 41.0,16.4M35.0,26.8L41.0,16.4M41.0,16.4C45.6,5.3 58.7,18.4 47.6,23.0M37.2,29.0L47.6,23.0M47.6,23.0C57.2,15.7 62.0,33.6 50.0,32.0M38.0,32.0L50.0,32.0M50.0,32.0C62.0,30.4 57.2,48.3 47.6,41.0M37.2,35.0L47.6,41.0M47.6,41.0C58.7,45.6 45.6,58.7 41.0,47.6M35.0,37.2L41.0,47.6M41.0,47.6C48.3,57.2 30.4,62.0 32.0,50.0M32.0,38.0L32.0,50.0M32.0,50.0C33.6,62.0 15.7,57.2 23.0,47.6M29.0,37.2L23.0,47.6M23.0,47.6C18.4,58.7 5.3,45.6 16.4,41.0M26.8,35.0L16.4,41.0M16.4,41.0C6.8,48.3 2.0,30.4 14.0,32.0M26.0,32.0L14.0,32.0M14.0,32.0C2.0,33.6 6.8,15.7 16.4,23.0M26.8,29.0L16.4,23.0M16.4,23.0C5.3,18.4 18.4,5.3 23.0,16.4M29.0,26.8L23.0,16.4M23.0,16.4C15.7,6.8 33.6,2.0 32.0,14.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Cien<span> Hilos</span></a>
+<a class="pais" href="https://guslamas11-source.github.io/cienhilos/" title="Cambiar de país">Paraguay, cambiar</a><nav class="menu" aria-label="Calculadoras"><a href="/cienhilos/py/#trabajo">Trabajo</a><a href="/cienhilos/py/#impuestos">Impuestos</a><a href="/cienhilos/py/#plata" aria-current="page">Plata</a><a href="/cienhilos/py/#documentos">Documentos</a></nav>
+</div></header>
+<main><div class="envoltura">
+<nav class="migas" aria-label="Ubicación"><a href="/cienhilos/py/">Inicio</a> › <a href="/cienhilos/py/#plata">Plata</a></nav>
+<h1>Calculadora de ahorro</h1>
+<p class="bajada">Mirá cuánto podés juntar ahorrando todos los meses y cuánto suman los intereses con el tiempo.</p>
+
+<form class="tarjeta calc" id="f" onsubmit="return false">
+  <div class="fila">
+    <div class="campo"><label for="ini">Lo que ya tenés ahorrado</label><input id="ini" inputmode="numeric" data-gs value="0"></div>
+    <div class="campo"><label for="men">Lo que ahorrás por mes</label><input id="men" inputmode="numeric" data-gs value="500.000"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="tasa">Interés anual (%)</label><input id="tasa" inputmode="decimal" value="7"><span class="ayuda">Mirá cuánto pagan los bancos en <a href="/cienhilos/py/tasas-cda/">tasas de plazo fijo</a>.</span></div>
+    <div class="campo"><label for="anios">Años</label><input id="anios" inputmode="decimal" value="5"></div>
+  </div>
+  <div class="resultado" aria-live="polite">
+    <div class="etiqueta">Vas a tener</div>
+    <div class="grande" id="res">–</div>
+    <table><tbody>
+      <tr><td>Lo que pusiste vos</td><td class="n" id="tApo"></td></tr>
+      <tr><td>Lo que ganaste de intereses</td><td class="n" id="tInt"></td></tr>
+    </tbody></table>
+  </div>
+</form>
+
+<div class="anuncio"></div>
+
+<h2>El interés compuesto, en simple</h2>
+<p>Cuando los intereses se suman a tu ahorro, el mes siguiente ganás intereses también sobre esos intereses. Eso es el <b>interés compuesto</b>: al principio casi no se nota, pero con los años hace una diferencia grande.</p>
+<div class="ejemplo"><b>Ejemplo:</b> ahorrando Gs. 500.000 por mes durante 5 años ponés Gs. 30.000.000. Con un 7 % anual llegás a unos Gs. 35,8 millones: casi 6 millones son intereses.</div>
+<h2>Consejos para que funcione</h2>
+<ul>
+  <li><b>Ahorrá primero, gastá después:</b> separá el ahorro el día que cobrás, no lo que sobra a fin de mes.</li>
+  <li><b>Inflación:</b> si tu ahorro gana menos que la inflación, pierde poder de compra aunque el número crezca.</li>
+  <li><b>Seguridad:</b> mirá la calificación del banco y la garantía de depósitos antes de elegir dónde ahorrar.</li>
+</ul>
+<p class="aviso">Cálculo orientativo con interés compuesto mensual y tasa constante. No incluye impuestos ni comisiones, y no es una recomendación de inversión.</p>
+
+</div></main>
+<footer class="sitio"><div class="envoltura">
+<p>Cien Hilos: calculadoras gratis. Cifras de Paraguay vigentes desde julio de 2026. Los resultados son orientativos: para tu caso, consultá con un contador o con el Ministerio de Trabajo.</p>
+<p><a href="/cienhilos/py/sobre/">Sobre el sitio</a> · <a href="/cienhilos/py/privacidad/">Privacidad</a> · <a href="/cienhilos/py/contacto/">Contacto</a> · Actualizado: 31/12/2026</p>
+</div></footer>
+<script src="/cienhilos/py/assets/ui.js"></script><script src="/cienhilos/py/assets/calculos.js"></script><script src="/cienhilos/py/assets/docs.js"></script><script src="/cienhilos/py/assets/tejidos.js"></script><script src="/cienhilos/py/assets/portada-pais.js"></script>
+<script src="/cienhilos/py/assets/p-ahorro.js"></script>
+</body>
+</html>

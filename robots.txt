@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://guslamas11-source.github.io/cienhilos/sitemap.xml
+Sitemap: https://guslamas11-source.github.io/cienhilos/py/sitemap.xml
+Sitemap: https://guslamas11-source.github.io/cienhilos/mx/sitemap.xml

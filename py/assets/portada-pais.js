@@ -1,0 +1,1 @@
+window.PORTADA = { tejido: "nanduti", descuento: "IPS", p: " %", archivo: "Mi sueldo en ñandutí.png", boton: "Compartir mi ñandutí", neto: s => { const r = CPY.salarioNeto(s); return { desc: r.ips, neto: r.neto }; } };
